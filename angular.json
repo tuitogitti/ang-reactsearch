@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "ang_kpreactsearch": {
+    "ang-reactsearch": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,16 +56,13 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "ang_kpreactsearch:build:production"
+              "buildTarget": "ang-reactsearch:build:production"
             },
             "development": {
-              "buildTarget": "ang_kpreactsearch:build:development"
+              "buildTarget": "ang-reactsearch:build:development"
             }
           },
           "defaultConfiguration": "development"
-        },
-        "test": {
-          "builder": "@angular/build:unit-test"
         }
       }
     }
